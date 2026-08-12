@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Contact Aniqa Muskaan for web development projects, collaborations and professional opportunities.">
+
+    <meta name="author"
+          content="Aniqa Muskaan">
+
+    <meta name="robots"
+          content="index, follow">
+
+    <title>Contact | Aniqa Muskaan - Web Developer</title>
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+</head>
+
+
+<body>
+
+<a class="skip-link"
+   href="#main-content">
+    Skip to main content
+</a>
+
+
+<header class="site-header">
+
+    <nav class="navbar"
+         aria-label="Primary navigation">
+
+        <a href="index.html"
+           class="logo"
+           aria-label="Aniqa Muskaan home">
+            <span>&lt;</span>AM<span>/&gt;</span>
+        </a>
+
+        <button class="menu-toggle"
+                type="button"
+                aria-expanded="false"
+                aria-controls="primary-menu"
+                aria-label="Open navigation menu">
+
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </button>
+
+
+        <ul class="nav-links"
+            id="primary-menu">
+
+            <li>
+                <a href="index.html">
+                    Home
+                </a>
+            </li>
+
+            <li>
+                <a href="about.html">
+                    About
+                </a>
+            </li>
+
+            <li>
+                <a href="projects.html">
+                    Projects
+                </a>
+            </li>
+
+            <li>
+                <a href="contact.html"
+                   aria-current="page">
+                    Contact
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+
+<main id="main-content">
+
+    <section class="page-hero section">
+
+        <p class="eyebrow">
+            Get In Touch
+        </p>
+
+        <h1>
+            Let's start a
+            <span class="gradient-text">
+                conversation.
+            </span>
+        </h1>
+
+        <p>
+            Have a project idea, collaboration opportunity
+            or simply want to say hello? Send a message.
+        </p>
+
+    </section>
+
+
+    <section class="section contact-layout"
+             aria-labelledby="contact-title">
+
+        <div class="contact-info">
+
+            <p class="eyebrow">
+                Contact
+            </p>
+
+            <h2 id="contact-title">
+                Let's build something
+                <span class="gradient-text">
+                    useful.
+                </span>
+            </h2>
+
+            <p>
+                I'm interested in web development projects,
+                internships, collaborations and opportunities
+                where I can create meaningful digital experiences.
+            </p>
+
+
+            <address>
+
+                <div class="contact-detail">
+
+                    <span aria-hidden="true">
+                        ✉
+                    </span>
+
+                    <div>
+                        <strong>Email</strong>
+                        <a href="mailto:hello@example.com">
+                            hello@example.com
+                        </a>
+                    </div>
+
+                </div>
+
+
+                <div class="contact-detail">
+
+                    <span aria-hidden="true">
+                        ◎
+                    </span>
+
+                    <div>
+                        <strong>Location</strong>
+                        <span>India</span>
+                    </div>
+
+                </div>
+
+
+                <div class="contact-detail">
+
+                    <span aria-hidden="true">
+                        ↗
+                    </span>
+
+                    <div>
+                        <strong>GitHub</strong>
+                        <a href="https://github.com/aniquamuskaan3"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            View GitHub
+                        </a>
+                    </div>
+
+                </div>
+
+            </address>
+
+        </div>
+
+
+        <div class="form-wrapper">
+
+            <form id="contact-form"
+                  class="contact-form"
+                  novalidate>
+
+                <div class="form-group">
+
+                    <label for="name">
+                        Full Name
+                        <span aria-hidden="true">*</span>
+                    </label>
+
+                    <input
+                        id="name"
+                        name="name"
+                        type="text"
+                        autocomplete="name"
+                        required
+                        minlength="2"
+                        aria-describedby="name-help name-error"
+                        placeholder="Enter your full name">
+
+                    <small id="name-help">
+                        Please enter at least 2 characters.
+                    </small>
+
+                    <p id="name-error"
+                       class="field-error"
+                       role="alert"
+                       hidden>
+                    </p>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="email">
+                        Email Address
+                        <span aria-hidden="true">*</span>
+                    </label>
+
+                    <input
+                        id="email"
+                        name="email"
+                        type="email"
+                        autocomplete="email"
+                        required
+                        aria-describedby="email-help email-error"
+                        placeholder="you@example.com">
+
+                    <small id="email-help">
+                        I'll use this only to respond to your message.
+                    </small>
+
+                    <p id="email-error"
+                       class="field-error"
+                       role="alert"
+                       hidden>
+                    </p>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="subject">
+                        Subject
+                        <span aria-hidden="true">*</span>
+                    </label>
+
+                    <input
+                        id="subject"
+                        name="subject"
+                        type="text"
+                        required
+                        minlength="3"
+                        aria-describedby="subject-error"
+                        placeholder="What would you like to discuss?">
+
+                    <p id="subject-error"
+                       class="field-error"
+                       role="alert"
+                       hidden>
+                    </p>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="message">
+                        Message
+                        <span aria-hidden="true">*</span>
+                    </label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="7"
+                        required
+                        minlength="10"
+                        aria-describedby="message-help message-error"
+                        placeholder="Tell me a little about your project..."></textarea>
+
+                    <small id="message-help">
+                        Please provide at least 10 characters.
+                    </small>
+
+                    <p id="message-error"
+                       class="field-error"
+                       role="alert"
+                       hidden>
+                    </p>
+
+                </div>
+
+
+                <button type="submit"
+                        class="btn btn-primary form-submit">
+
+                    Send Message
+                    <span aria-hidden="true">→</span>
+
+                </button>
+
+
+                <div id="form-status"
+                     class="form-status"
+                     role="status"
+                     aria-live="polite"
+                     tabindex="-1">
+                </div>
+
+            </form>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer class="site-footer">
+
+    <div class="footer-content">
+
+        <div>
+
+            <a href="index.html"
+               class="logo">
+                <span>&lt;</span>AM<span>/&gt;</span>
+            </a>
+
+            <p>
+                Building thoughtful experiences
+                for the modern web.
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h2 class="footer-title">
+                Navigation
+            </h2>
+
+            <ul class="footer-links">
+
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+
+                <li>
+                    <a href="about.html">About</a>
+                </li>
+
+                <li>
+                    <a href="projects.html">Projects</a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>
+            © <span id="year"></span>
+            Aniqa Muskaan.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<script src="js/script.js" defer></script>
+
+</body>
+</html>
